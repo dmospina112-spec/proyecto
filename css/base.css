@@ -1,0 +1,13 @@
+/* Reset básico y estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: rgba(85, 6, 6, 0.753);
+  padding-bottom: 60px;
+  line-height: 1.6;
+}

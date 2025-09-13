@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Metadatos esenciales -->
+  <meta charset="UTF-8">
+  <meta name="APP EDUCATIVA" content="width=device-width, initial-scale=1.0">
+  <title>APP EDUCATIVA</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/login.css">
+</body>
+</head>
+
+
+<!-- Encabezado con logo -->
+<header class="text-center my-4">
+  <h2 class="mt-2 text-primary">Institución Educativa Gilberto Alzate Avendaño</h2>
+</header>
+</head>
+
+<body>
+    <section class="seccion activa login-section">
+      <h1 class="titulo-login">Iniciar Sesión</h1>
+
+      <!-- Formulario de login -->
+       
+      <form id="loginForm">
+        <label for="user">Usuario:</label>
+        <input type="text" id="user" required>
+
+        <label for="pass">Contraseña:</label>
+        <input type="password" id="pass" required>
+
+        <button type="submit">Ingresar</button>
+
+        <!-- Mensaje de error -->
+        <p id="loginMensaje" class="error"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Script de login -->
+  <script src="../js/login.js"></script>
+</body>
+</html>

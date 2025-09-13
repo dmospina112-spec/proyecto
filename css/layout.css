@@ -1,0 +1,37 @@
+/* ========== layout.css ========== */
+/* Estilos compartidos entre todas las páginas: navbar y footer */
+
+/* ===== Navbar ===== */
+.navbar {
+  background: #111;
+  padding: 15px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.navbar a {
+  color: rgb(199, 198, 134);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #111;
+  color: #cfafaf;
+  text-align: center;
+  padding: 15px 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 14px;
+}

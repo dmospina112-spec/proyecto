@@ -1,0 +1,81 @@
+/* ========== index.css ========== */
+/* Estilos específicos para index.html */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f4;
+}
+
+#empresa-header {
+  background-color: #ff4d4d;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#titulo-empresa {
+  margin: 0;
+  font-size: 3em;
+  letter-spacing: 1px;
+}
+
+#subtitulo-empresa {
+  margin: 10px 0 20px;
+  font-size: 1.4em;
+  font-weight: 300;
+}
+
+#cambiar-titulo {
+  background-color: white;
+  color: hsl(0, 100%, 65%);
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+#cambiar-titulo:hover {
+  background-color: #ffe6e6;
+}
+
+
+.seccion {
+  display: none;
+  padding: 30px 20px;
+  background-color: rgb(129, 135, 229);
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(35, 168, 79, 0.08);
+  margin: 40px auto;
+  max-width: 900px;
+  transition: all 0.3s ease;
+}
+
+.seccion.activa {
+  display: block;
+}
+
+.seccion:hover {
+  transform: translateY(-5px);
+}
+
+main h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #030303;
+  position: relative;
+}
+
+main h1::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  margin: 10px auto 0;
+  background: #020405;
+  border-radius: 2px;
+}
